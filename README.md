@@ -4,6 +4,19 @@ This project studies transaction fraud detection on the PaySim dataset, from dat
 
 The final model bundle is included in the repository. The notebooks document the analysis and training workflow; they do not need to be rerun to use the saved model.
 
+
+## Visual Results
+
+**Amount log distribution**
+![Amount log distribution](images/01_amount_log_distribution.png)
+
+**Number of transactions and fraudulent transactions by hour of the day.**
+![Transactions and Fraud by Hour of Day](images/02_hour_of_day.png)
+
+**Confusion matrix on the test set**
+![Test Confusion Matrix](images/03_confusion_matrix_test.png)
+
+
 ## Project structure
 
 ```text
